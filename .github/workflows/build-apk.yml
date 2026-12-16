@@ -1,4 +1,4 @@
-@"
+
 name: Build DrinkPace APK
 on:
   push:
@@ -21,4 +21,4 @@ jobs:
         with:
           name: app-debug
           path: app/build/outputs/apk/debug/app-debug.apk
-"@ | Set-Content .github\workflows\build-apk.yml; git add .; git commit -m "Fix workflow"; git push -f origin main
+          
