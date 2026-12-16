@@ -3,6 +3,7 @@ package com.drinkpace.app.notifications
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import androidx.glance.appwidget.updateAll
 import com.drinkpace.app.appContainer
 import com.drinkpace.app.domain.HydrationConfig
 import com.drinkpace.app.widget.DrinkPaceWidget

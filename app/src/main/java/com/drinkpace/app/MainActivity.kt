@@ -5,6 +5,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.glance.appwidget.updateAll
 import com.drinkpace.app.notifications.ReminderScheduler
 import com.drinkpace.app.ui.DrinkPaceApp
 import com.drinkpace.app.ui.DrinkPaceTheme

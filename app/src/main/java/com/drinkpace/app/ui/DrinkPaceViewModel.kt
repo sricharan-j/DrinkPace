@@ -3,6 +3,7 @@ package com.drinkpace.app.ui
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import androidx.glance.appwidget.updateAll
 import com.drinkpace.app.DrinkPaceApplication
 import com.drinkpace.app.domain.HydrationConfig
 import com.drinkpace.app.domain.HydrationState

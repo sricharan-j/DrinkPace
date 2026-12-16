@@ -17,12 +17,19 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
+      - uses: android-actions/setup-android@v3
+
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.4.1'
 
+      - name: Generate Gradle wrapper
+        run: gradle wrapper
+        working-directory: .
+
       - name: Build Debug APK
-        run: gradle assembleDebug --stacktrace
+        run: ./gradlew assembleDebug --stacktrace
+        working-directory: .
 
       - uses: actions/upload-artifact@v4
         with:

@@ -15,10 +15,10 @@ DrinkPace is a tracking and reminder tool. The daily target is a configurable us
 
 ## Build an APK
 
-Requirements: Android Studio with Android SDK Platform 36, JDK 17, and Gradle 8.13.
+Requirements: Android SDK Platform 36 and JDK 17. The project uses Android Gradle Plugin 9.1.0 and Gradle 9.4.1.
 
 1. Open the `drinkpace-android` folder in Android Studio, or open a terminal in that folder.
-2. The Gradle wrapper distribution is pinned in `gradle/wrapper/gradle-wrapper.properties`. If the wrapper scripts are not present yet, generate them once with an installed Gradle 8.13: `gradle wrapper --gradle-version 8.13`.
+2. The Gradle wrapper distribution is pinned in `gradle/wrapper/gradle-wrapper.properties`. If the wrapper scripts are not present yet, generate them once with an installed Gradle 9.4.1: `gradle wrapper --gradle-version 9.4.1`.
 3. Build a debug APK from the project folder:
 
    ```shell
@@ -45,7 +45,3 @@ app/src/main/java/com/drinkpace/app/
 ## Reminder behavior
 
 Normal Mode starts at 105 minutes (adjustable from 90–120). Dorm Mode starts at 40 minutes (adjustable from 30–60) and is rescheduled only while the active time block remains below its allocated goal. Android notification permission is requested from the app's Reminders section. Exact-alarm access can be granted there as well; when Android does not allow exact alarms, the app falls back to an inexact idle-safe alarm.
-
-Project setup in progress.
-
-An Android-first hydration reminder app built with Kotlin, Jetpack Compose, Jetpack Glance, and local DataStore persistence.
